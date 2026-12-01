@@ -1,6 +1,6 @@
 ---
 name: deep-learning
-description: 在人工智能领域进行训练model的时候使用的skill,里面浓缩了在过往的训练过程中的经验。
+description: 用户请求涉及机器学习、深度学习或神经网络模型训练时使用，提供领域方法与经验。它是领域补充 skill；每次对话的通用表达规范仍由 normal skill 提供，两者应同时加载，不相互替代。
 metadata:
   short-description: 深度学习，机器学习，神经网络，训练。
 ---
