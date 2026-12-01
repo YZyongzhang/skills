@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Learning"
+  short_description: "Plan, implement, and debug deep learning workflows"
+  default_prompt: "Help me with this deep learning task."
